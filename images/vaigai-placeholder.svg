@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+	<!-- Placeholder: replace with a real Vaigai figure (PNG or JPG) and update the src in index.html and research.html -->
+	<rect x="2" y="2" width="796" height="496" rx="16" fill="#2a2638" stroke="#8f85a3" stroke-width="3" stroke-dasharray="14 10"/>
+	<g fill="none" stroke="#b8a9d9" stroke-width="3" stroke-linecap="round" opacity=".7">
+		<path d="M150 330 C 280 230, 470 250, 650 150"/>
+		<path d="M150 350 C 300 260, 480 280, 650 175" stroke-dasharray="2 12"/>
+	</g>
+	<text x="400" y="420" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#e6def0">Figure coming soon</text>
+	<text x="400" y="460" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#b3a8c4">Vaigai stellar stream</text>
+</svg>
